@@ -28,25 +28,15 @@
               <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
                   <Group type="102" alignment="0" attributes="0">
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="lblCancha" alignment="0" min="-2" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="lblCancha" min="-2" max="-2" attributes="0"/>
                       <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="cboCancha" alignment="0" min="-2" pref="230" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="cboCancha" min="-2" pref="230" max="-2" attributes="0"/>
                       <EmptySpace min="-2" pref="40" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="lblFecha" alignment="0" min="-2" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="lblFecha" min="-2" max="-2" attributes="0"/>
                       <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="txtFecha" alignment="0" min="-2" pref="120" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="txtFecha" min="-2" pref="120" max="-2" attributes="0"/>
                   </Group>
-                  <Group type="102" alignment="0" attributes="0">
-                      <Component id="btnVer" min="-2" max="-2" attributes="0"/>
-                  </Group>
+                  <Component id="btnVer" min="-2" max="-2" attributes="0"/>
                   <Component id="jScrollPane1" alignment="0" pref="820" max="32767" attributes="0"/>
                   <Component id="lblInfo" alignment="0" min="-2" max="-2" attributes="0"/>
               </Group>
@@ -65,9 +55,7 @@
                   <Component id="txtFecha" alignment="3" min="-2" max="-2" attributes="0"/>
               </Group>
               <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
-              <Group type="103" groupAlignment="3" attributes="0">
-                  <Component id="btnVer" alignment="3" min="-2" max="-2" attributes="0"/>
-              </Group>
+              <Component id="btnVer" min="-2" max="-2" attributes="0"/>
               <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
               <Component id="jScrollPane1" pref="260" max="32767" attributes="0"/>
               <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
@@ -86,8 +74,7 @@
     <Component class="javax.swing.JComboBox" name="cboCancha">
       <Properties>
         <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
-          <StringArray count="0">
-          </StringArray>
+          <StringArray count="0"/>
         </Property>
       </Properties>
       <AuxValues>
@@ -96,7 +83,7 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblFecha">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Fecha (aaaammdd):"/>
+        <Property name="text" type="java.lang.String" value="Fecha (a&#xf1;o/mes/dia):"/>
       </Properties>
     </Component>
     <Component class="javax.swing.JTextField" name="txtFecha">
@@ -122,7 +109,7 @@
               <Table columnCount="5" rowCount="0">
                 <Column editable="false" title="Hora" type="java.lang.Object"/>
                 <Column editable="false" title="Estado" type="java.lang.Object"/>
-                <Column editable="false" title="N° reserva" type="java.lang.Object"/>
+                <Column editable="false" title="N&#xb0; reserva" type="java.lang.Object"/>
                 <Column editable="false" title="Titular" type="java.lang.Object"/>
                 <Column editable="false" title="Estado de la reserva" type="java.lang.Object"/>
               </Table>
@@ -136,7 +123,7 @@
     </Container>
     <Component class="javax.swing.JLabel" name="lblInfo">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Horario de atención: 08:00 a 23:00"/>
+        <Property name="text" type="java.lang.String" value="Horario de atenci&#xf3;n: 08:00 a 23:00"/>
       </Properties>
     </Component>
   </SubComponents>

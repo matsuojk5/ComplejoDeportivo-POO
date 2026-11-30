@@ -38,17 +38,11 @@
                           <Component id="txtDesde" alignment="0" min="-2" pref="230" max="-2" attributes="0"/>
                       </Group>
                       <EmptySpace min="-2" pref="40" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="lblHasta" alignment="0" min="-2" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="lblHasta" min="-2" max="-2" attributes="0"/>
                       <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="txtHasta" alignment="0" min="-2" pref="120" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="txtHasta" min="-2" pref="120" max="-2" attributes="0"/>
                   </Group>
-                  <Group type="102" alignment="0" attributes="0">
-                      <Component id="btnGenerar" min="-2" max="-2" attributes="0"/>
-                  </Group>
+                  <Component id="btnGenerar" min="-2" max="-2" attributes="0"/>
                   <Component id="jScrollPane1" alignment="0" pref="820" max="32767" attributes="0"/>
                   <Component id="lblInfo" alignment="0" min="-2" max="-2" attributes="0"/>
               </Group>
@@ -72,9 +66,7 @@
                   <Component id="txtHasta" alignment="3" min="-2" max="-2" attributes="0"/>
               </Group>
               <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
-              <Group type="103" groupAlignment="3" attributes="0">
-                  <Component id="btnGenerar" alignment="3" min="-2" max="-2" attributes="0"/>
-              </Group>
+              <Component id="btnGenerar" min="-2" max="-2" attributes="0"/>
               <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
               <Component id="jScrollPane1" pref="260" max="32767" attributes="0"/>
               <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
@@ -94,9 +86,9 @@
       <Properties>
         <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
           <StringArray count="4">
-            <StringItem index="0" value="Ocupación por cancha"/>
+            <StringItem index="0" value="Ocupaci&#xf3;n por cancha"/>
             <StringItem index="1" value="Productividad del personal"/>
-            <StringItem index="2" value="Jugadores con más reservas"/>
+            <StringItem index="2" value="Jugadores con m&#xe1;s reservas"/>
             <StringItem index="3" value="Ingresos por rango de fechas"/>
           </StringArray>
         </Property>
@@ -107,14 +99,14 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblDesde">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Desde (aaaammdd):"/>
+        <Property name="text" type="java.lang.String" value="Desde (a&#xf1;o/mes/dia):"/>
       </Properties>
     </Component>
     <Component class="javax.swing.JTextField" name="txtDesde">
     </Component>
     <Component class="javax.swing.JLabel" name="lblHasta">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Hasta (aaaammdd):"/>
+        <Property name="text" type="java.lang.String" value="Hasta (a&#xf1;o/mes/dia):"/>
       </Properties>
     </Component>
     <Component class="javax.swing.JTextField" name="txtHasta">
