@@ -1,16 +1,12 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
- */
 package complejo.modelo;
 
 /**
- *
- * @author Matsuo
+ * Contrato de la "tarjeta" del jugador.
+ * Cada tipo de jugador aplica su descuento a su manera (polimorfismo).
  */
 public interface TipoJugador {
-    
+
     double aplicarDescuento(double monto);
+
     String getNombre();
-    
 }

@@ -16,12 +16,32 @@ public class GestorCanchas {
         return -1;
     }
 
+    private String validarCampos(String codigo, String nombre, int capacidad, double tarifaBase) {
+        if (codigo.trim().isEmpty()) {
+            return "El código es obligatorio";
+        }
+        if (nombre.trim().isEmpty()) {
+            return "El nombre es obligatorio";
+        }
+        if (capacidad <= 0) {
+            return "La capacidad debe ser mayor a 0";
+        }
+        if (tarifaBase <= 0) {
+            return "La tarifa debe ser mayor a 0";
+        }
+        return "OK";
+    }
+
     public String registrar(Cancha c) {
+        String validacion = validarCampos(c.getCodigo(), c.getNombre(), c.getCapacidad(), c.getTarifaBase());
+        if (!validacion.equals("OK")) {
+            return validacion;
+        }
         if (cantidad >= canchas.length) {
             return "No hay espacio para más canchas";
         }
         if (buscarPosicion(c.getCodigo()) != -1) {
-            return "Ya existe una cancha con el codigo " + c.getCodigo();
+            return "Ya existe una cancha con el código " + c.getCodigo();
         }
         canchas[cantidad] = c;
         cantidad++;
@@ -40,6 +60,10 @@ public class GestorCanchas {
         Cancha c = buscar(codigo);
         if (c == null) {
             return "No existe la cancha " + codigo;
+        }
+        String validacion = validarCampos(codigo, nombre, capacidad, tarifaBase);
+        if (!validacion.equals("OK")) {
+            return validacion;
         }
         c.setNombre(nombre);
         c.setCapacidad(capacidad);
