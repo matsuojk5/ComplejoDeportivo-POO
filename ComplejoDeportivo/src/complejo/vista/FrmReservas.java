@@ -37,6 +37,7 @@ public class FrmReservas extends javax.swing.JFrame {
         btnCancelar.setVisible(!esEncargado);
         btnIniciar.setVisible(esEncargado);
         btnFinalizar.setVisible(esEncargado);
+        btnIncidencia.setVisible(esEncargado);
     }
 
     private void cargarCanchas() {
@@ -151,6 +152,7 @@ public class FrmReservas extends javax.swing.JFrame {
         btnConfirmar = new javax.swing.JButton();
         btnIniciar = new javax.swing.JButton();
         btnFinalizar = new javax.swing.JButton();
+        btnIncidencia = new javax.swing.JButton();
         btnCancelar = new javax.swing.JButton();
         btnHistorial = new javax.swing.JButton();
         btnLimpiar = new javax.swing.JButton();
@@ -212,6 +214,13 @@ public class FrmReservas extends javax.swing.JFrame {
         btnFinalizar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnFinalizarActionPerformed(evt);
+            }
+        });
+
+        btnIncidencia.setText("Registrar incidencia");
+        btnIncidencia.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnIncidenciaActionPerformed(evt);
             }
         });
 
@@ -306,6 +315,8 @@ public class FrmReservas extends javax.swing.JFrame {
             .addGap(12, 12, 12)
             .addComponent(btnFinalizar)
             .addGap(12, 12, 12)
+            .addComponent(btnIncidencia)
+            .addGap(12, 12, 12)
             .addComponent(btnCancelar)
             .addGap(12, 12, 12)
             .addComponent(btnHistorial)
@@ -354,6 +365,7 @@ public class FrmReservas extends javax.swing.JFrame {
             .addComponent(btnConfirmar)
             .addComponent(btnIniciar)
             .addComponent(btnFinalizar)
+            .addComponent(btnIncidencia)
             .addComponent(btnCancelar)
             .addComponent(btnHistorial)
             .addComponent(btnLimpiar)
@@ -443,6 +455,28 @@ public class FrmReservas extends javax.swing.JFrame {
                 "Partido finalizado: la cancha vuelve a estar Disponible");
     }//GEN-LAST:event_btnFinalizarActionPerformed
 
+    private void btnIncidenciaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnIncidenciaActionPerformed
+        int numero = numeroSeleccionado();
+        if (numero == -1) {
+            return;
+        }
+        String descripcion = JOptionPane.showInputDialog(this, "Describe la incidencia (ej. red rota):");
+        if (descripcion == null) {
+            return;
+        }
+        String texto = JOptionPane.showInputDialog(this, "Cargo por la incidencia (S/):");
+        if (texto == null) {
+            return;
+        }
+        try {
+            double monto = Double.parseDouble(texto.trim());
+            mostrarResultado(Sistema.reservas.registrarIncidencia(numero, descripcion.trim(), monto, Sistema.usuarioActual),
+                    "Incidencia registrada. Se cobrará en el comprobante.");
+        } catch (NumberFormatException e) {
+            JOptionPane.showMessageDialog(this, "Ingresa un monto válido");
+        }
+    }//GEN-LAST:event_btnIncidenciaActionPerformed
+
     private void btnCancelarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCancelarActionPerformed
         int numero = numeroSeleccionado();
         if (numero == -1) {
@@ -497,6 +531,7 @@ public class FrmReservas extends javax.swing.JFrame {
     private javax.swing.JButton btnCrear;
     private javax.swing.JButton btnFinalizar;
     private javax.swing.JButton btnHistorial;
+    private javax.swing.JButton btnIncidencia;
     private javax.swing.JButton btnIniciar;
     private javax.swing.JButton btnLimpiar;
     private javax.swing.JComboBox<String> cboCancha;

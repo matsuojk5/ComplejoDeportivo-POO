@@ -104,6 +104,14 @@ public class GestorReservas {
         return r.finalizar(encargado);
     }
 
+    public String registrarIncidencia(int numero, String descripcion, double monto, String encargado) {
+        Reserva r = buscar(numero);
+        if (r == null) {
+            return "No existe la reserva " + numero;
+        }
+        return r.registrarIncidencia(descripcion, monto, encargado);
+    }
+
     public String cancelar(int numero, int horasAnticipacion) {
         Reserva r = buscar(numero);
         if (r == null) {

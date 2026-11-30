@@ -27,6 +27,7 @@ public class Reserva {
     private int cantidadHistorial = 0;
 
     private double adelanto = 0;
+    private double incidencias = 0;
     private boolean adelantoDevuelto = false;
     private String recepcionista;
     private String encargado = "";
@@ -136,6 +137,25 @@ public class Reserva {
         titular.sumarReservaFinalizada();
         agregarHistorial("Finalizada (cerró " + usuarioEncargado + ")");
         return "OK";
+    }
+
+    public String registrarIncidencia(String descripcion, double monto, String usuarioEncargado) {
+        if (!estado.equals("En Juego")) {
+            return "Solo se registran incidencias durante el partido (estado actual: " + estado + ")";
+        }
+        if (descripcion.equals("")) {
+            return "Escribe la descripción de la incidencia";
+        }
+        if (monto < 0) {
+            return "El cargo no puede ser negativo";
+        }
+        incidencias = incidencias + monto;
+        agregarHistorial("Incidencia: " + descripcion + " - cargo S/ " + redondear(monto) + " (registró " + usuarioEncargado + ")");
+        return "OK";
+    }
+
+    public double getIncidencias() {
+        return incidencias;
     }
 
     public String cancelar(int horasAnticipacion) {

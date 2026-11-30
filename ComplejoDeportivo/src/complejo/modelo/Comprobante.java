@@ -27,7 +27,7 @@ public abstract class Comprobante
         contador++;
         this.numero = contador;
         this.reserva = reserva;
-        this.incidencias = incidencias;
+        this.incidencias = reserva.getIncidencias() + incidencias;
     }
 
     public void calcular()

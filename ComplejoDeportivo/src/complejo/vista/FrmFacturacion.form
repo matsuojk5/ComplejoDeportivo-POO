@@ -138,7 +138,7 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblIncidencias">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Cargo por incidencias (S/):"/>
+        <Property name="text" type="java.lang.String" value="Otros cargos (S/):"/>
       </Properties>
     </Component>
     <Component class="javax.swing.JTextField" name="txtIncidencias">

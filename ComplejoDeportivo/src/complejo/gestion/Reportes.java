@@ -97,11 +97,14 @@ public class Reportes {
         if (limite > 10) {
             limite = 10;
         }
-        Object[][] filas = new Object[limite][];
+        Object[][] filas = new Object[limite + 1][];
+        int total = 0;
         for (int i = 0; i < limite; i++) {
             filas[i] = new Object[]{i + 1, copia[i].getDni(), copia[i].getNombreCompleto(),
                 copia[i].getReservasFinalizadas(), copia[i].getTipoNombre()};
+            total = total + copia[i].getReservasFinalizadas();
         }
+        filas[limite] = new Object[]{"TOTAL", "", "", total, ""};
         return filas;
     }
 

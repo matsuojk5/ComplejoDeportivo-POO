@@ -93,7 +93,7 @@ public class FrmFacturacion extends javax.swing.JFrame {
 
         cboTipo.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Boleta", "Factura" }));
 
-        lblIncidencias.setText("Cargo por incidencias (S/):");
+        lblIncidencias.setText("Otros cargos (S/):");
 
         lblRuc.setText("RUC (solo factura):");
 
@@ -252,7 +252,7 @@ public class FrmFacturacion extends javax.swing.JFrame {
                 JOptionPane.showMessageDialog(this, resultado);
             }
         } catch (NumberFormatException e) {
-            JOptionPane.showMessageDialog(this, "El cargo por incidencias debe ser un número");
+            JOptionPane.showMessageDialog(this, "Otros cargos debe ser un número");
         }
     }//GEN-LAST:event_btnEmitirActionPerformed
 
